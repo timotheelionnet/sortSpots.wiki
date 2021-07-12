@@ -22,10 +22,22 @@ Masks should be tiff files (extension .tif or .tiff). They can be 2D or 3D. If t
 
 ### File naming:
 In batch mode, spot coordinates and mask images are matched with each other automatically based on their names. This works best when files follow simple rules like:
-C1-cell1.loc4 _file holding the coordinates in channel 1 _
-C2-cell2.loc4 _file holding the coordinates in channel 2 _
-C3-cell3.loc4 _file holding the coordinates in channel 3 _
-cell3Mask.tiff _file holding the mask _
+
+C1-cell1.loc4    _(file holding the coordinates of channel 1 spots for cell 1)_
+
+C2-cell1.loc4    _(file holding the coordinates of channel 2 spots for cell 1)_
+
+C3-cell1.loc4    _(file holding the coordinates of channel 3 spots for cell 1)_
+
+cell1Mask.tiff    _(file holding the mask for cell 1)_
+
+C1-cell2.loc4    _(file holding the coordinates of channel 1 spots for cell 2)_
+
+C2-cell2.loc4    _(file holding the coordinates of channel 2 spots for cell 2)_
+
+C3-cell2.loc4    _(file holding the coordinates of channel 3 spots for cell 2)_
+
+cell2Mask.tiff    _(file holding the mask for cell 2)_
 
 # How to use sortSpots, based on the included examples
 
