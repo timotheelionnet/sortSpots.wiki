@@ -16,7 +16,7 @@ x_in_pix	y_in_pix	z_in_pix	< + arbitrary number of extra columns>
 
 The coordinates of the spot positions should be in units of pixels (voxels in 3D).
 **Spot coordinate files can contain a header line with column names, in which case the extension of the file should be .loc4** - See the examples folder for formatted files.
-There can be multiple spot coordinates channels corresponding to the same mask image.
+There can be an arbitrary number of spot coordinates channels corresponding to the same mask image.
 
 Masks should be tiff files (extension .tif or .tiff). They can be 2D or 3D. If the mask is a 2D image and the spot coordinates are in 3D, the spots will be assigned an ROI based on their {x,y} projection, ignoring the z coordinate.
 
@@ -38,6 +38,8 @@ C2-cell2.loc4    _(file holding the coordinates of channel 2 spots for cell 2)_
 C3-cell2.loc4    _(file holding the coordinates of channel 3 spots for cell 2)_
 
 cell2Mask.tiff    _(file holding the mask for cell 2)_
+
+There can be an arbitrary number of spot coordinates channel for each mask image.
 
 # How to use sortSpots, based on the included examples
 
