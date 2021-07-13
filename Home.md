@@ -8,6 +8,9 @@ Starting from files holding spot coordinates (e.g. from a single-molecule FISH e
 sortSpots can process a set of spots corresponding to a single image, or process multiple spots/masks sets in a folder in batch mode.
 
 ## input formats:
+
+You can find example files with correct formats in the examples subfolder.
+
 spot coordinate files should be formatted as tab delimited text as follows:
 ### in 2D:
 x_in_pix  	y_in_pix	< + arbitrary number of extra columns>
