@@ -70,10 +70,12 @@ There can be an arbitrary number of spot coordinates channel for each mask image
 
 8. The program will run and process each mask image identified as part of the dataset. All sets of files with names matching the pattern of the set of files entered and located in the same root folders will be processed. 
 ![output of the command line](https://github.com/timotheelionnet/sortSpots/blob/main/doc/commandLineOutput.png)
-
-9. A detection file (`_mask_sorted.loc4`) is generated for each detection file input. All columns are identical to the input, except the last column which lists the pixel value of the ROI that contains the spot. Rows are re-ordered by increasing ROI value. A second file (`_mask.sum`) lists for each mask/detection channel combo the path of the files processed, as well as summary statistics (spots per ROI). In Batch Mode, a global spreadsheet lists stats for each channel/mask combo including the names of the files processed (`spot_sort_stats.txt`).
 ![files generated](https://github.com/timotheelionnet/sortSpots/blob/main/doc/files.png)
+
+9. A detection file (`_mask_sorted.loc4`) is generated for each detection file input. All columns are identical to the input, except the last column which lists the pixel value of the ROI that contains the spot. Rows are re-ordered by increasing ROI value. A second file (`_mask.sum`) lists for each mask/detection channel combo the path of the files processed, as well as summary statistics (spots per ROI). 
 ![individual file spots statistics](https://github.com/timotheelionnet/sortSpots/blob/main/doc/fileOutput.png)
+
+10. In Batch Mode, a global spreadsheet lists stats for each channel/mask combo including the names of the files processed (`spot_sort_stats.txt`).
 ![global stats](https://github.com/timotheelionnet/sortSpots/blob/main/doc/spotStats.png)
 
 
