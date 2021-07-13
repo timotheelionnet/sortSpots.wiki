@@ -9,9 +9,7 @@ sortSpots can process a set of spots corresponding to a single image, or process
 
 ## input formats:
 
-You can find example files with correct formats in the examples subfolder.
-
-spot coordinate files should be formatted as tab delimited text as follows:
+You can find example files with correct formats in the examples subfolder. Spot coordinate files should be formatted as tab delimited text as follows:
 ### in 2D:
 x_in_pix  	y_in_pix	< + arbitrary number of extra columns>
 ### in 3D:
