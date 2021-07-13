@@ -75,7 +75,7 @@ There can be an arbitrary number of spot coordinates channel for each mask image
 9. A detection file (`_mask_sorted.loc4`) is generated for each detection file input. All columns are identical to the input, except the last column which lists the pixel value of the ROI that contains the spot. Rows are re-ordered by increasing ROI value. A second file (`_mask.sum`) lists for each mask/detection channel combo the path of the files processed, as well as summary statistics (spots per ROI). 
 ![individual file spots statistics](https://github.com/timotheelionnet/sortSpots/blob/main/doc/fileOutput.png)
 
-10. In Batch Mode, a global matrix spreadsheet lists stats for each ROI the number of spots in each channel.
+10. In Batch Mode, a global matrix spreadsheet lists stats for each ROI the number of spots in each channel. Channel names follow the format ch01_<common prefix for channel 1 filenames>_<common suffix for channel 1 filenames>. (actual names might change a bit because matlab does not like some characters in variable names).
 ![global matrix](https://github.com/timotheelionnet/sortSpots/blob/main/doc/spotMatrix.png)
 
 11. Also (redundant, legacy output) a spreadsheet lists the spot counts for each channel/mask combo, including the names of the files processed (`spot_sort_stats.txt`).
