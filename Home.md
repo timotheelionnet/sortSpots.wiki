@@ -9,7 +9,7 @@ sortSpots can process a set of spots corresponding to a single image, or process
 
 ## input formats:
 
-You can find example files with correct formats in the examples subfolder. Spot coordinate files should be formatted as tab delimited text as follows:
+You can find example files with correct formats in the examples subfolder. Spot coordinate files should tab-delimited ascii text formatted as follows:
 ### in 2D:
 x_in_pix  	y_in_pix	< + arbitrary number of extra columns>
 ### in 3D:
@@ -43,6 +43,30 @@ cell2Mask.tiff    _(file holding the mask for cell 2)_
 There can be an arbitrary number of spot coordinates channel for each mask image.
 
 # How to use sortSpots, based on the included examples
+
+0. In Matlab, navigate to the sortSpots folder (not needed if sortSpots is listed in Matlab's path).
+
+1. type `sortSpots;` in the command line, hit enter.
+
+2. since the example data spots coordinates are 3D (x,y,z), check the `3D` button. Since we will process multiple images that share the same naming pattern, we select the `Batch Mode` option. Uncheck the `Batch Mode` button when analyzing a single mask image.
+`Discard Background spots` is the default option - it will ignore and discard the spots that fall within the the background in the mask image (background is defined as the ROI with the lowest pixel value). Check the `Retain Background spots` to list all spots/ROIs from the mask image. `Combine spots from non-background ROIs` will provide statistics for background vs. non-background.
+
+3. Enter the location of the detection file for the first channel by navigating to the desired folder (top left commands), selecting the desired file name in the left panel, clicking `Add` (the file name should appear in the right panel), and then clicking `Done`.
+
+4. Repeat the operation for all detection channels (no limit on how many channels can be used).
+
+5. Once the first file from each of the detection channels has been entered, click `Done` or `Cancel` without any file name selected in the following file pop-up.
+
+6. Enter the location of the image file holding the mask in a similar way. **Only the files with extensions matching the `File Filter` expression at the top left are visible in the left panel. Enter `*` in the `File Filter` at the top left to show all files.** Non-Tiff image formats have not been tested.
+
+7. Enter the location of a folder that will hold the output files.
+
+8. The program will run and process each mask image identified as part of the dataset. All sets of files with names matching the pattern of the set of files entered and located in the same root folders will be processed. 
+
+9. A detection file is generated for each detection file input. All columns are identical to the input except the last column which lists the pixel value of the ROI that contains the spot. Rows are re-ordered by increasing ROI value.
+
+10. 
+
 
 
 
